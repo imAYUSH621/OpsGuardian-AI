@@ -3,6 +3,14 @@
 /.pnp
 .pnp.js
 
+# Strategy/plan documents (private)
+plans/MASTER_PLAN.md
+plans/ENHANCED_ARCHITECTURE.md
+plans/COMPLETE_SUCCESS_GUIDE.md
+plans/COMPETITIVE_DOMINATION_STRATEGY.md
+PROMPT LIST.txt
+RESEARCH.MD
+
 # testing
 /coverage
 
