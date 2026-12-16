@@ -39,3 +39,34 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Auto-added hygiene exclusions
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+*.pem
+*.key
+node_modules/
+.venv/
+venv/
+__pycache__/
+.next/
+.pytest_cache/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
+*.tar.gz
+*.apk
+*.exe
+*.dll
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.sqlite3
+*.log

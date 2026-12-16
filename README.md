@@ -133,10 +133,10 @@ OpsGuardian is designed for **zero lock-in**. Swap any provider via `.env`:
 
 ```bash
 # Swap search provider
-SEARCH_PROVIDER=elasticsearch  # or: opensearch, pinecone, weaviate, mock
+SEARCH_PROVIDER=elasticsearch 
 
 # Swap LLM provider  
-LLM_PROVIDER=openai  # or: anthropic, gemini, ollama, mock
+LLM_PROVIDER=openai  
 
 # Swap analytics
 ANALYTICS_PROVIDER=esql  # or: clickhouse, bigquery, mock
